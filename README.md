@@ -1,8 +1,8 @@
 # Glass Effect
 
-A theme for Obsidian that makes controls, context menus and panels look like glass.
+A theme for Obsidian that makes controls, context menus and panels look like glass. Inspired by the Liquid Glass aesthetic introduced in iOS 26 and macOS Tahoe
 
-I built this theme as an experiment on seeing how different UI elements on an app would function like a glass surface using CSS.
+I built this theme as an experiment on seeing how different UI elements on an app would function like a glass surface using only CSS.
 
 ![Screenshot](./screenshot.png)
 
